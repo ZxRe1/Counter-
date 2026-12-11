@@ -21,7 +21,7 @@ jobs:
           channel: stable
 
       - name: Siapkan project
-        run: flutter create --platforms=android .
+        run: flutter create --project-name counter_app --platforms=android .
 
       - name: Ambil dependencies
         run: flutter pub get
